@@ -1,0 +1,69 @@
+menu "Midi board configuration"
+
+     orsource "$IDF_PATH/examples/common_components/env_caps/$IDF_TARGET/Kconfig.env_caps"
+
+     config GPIO_INPUT_0
+        int "GPIO input pin 0"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 2 if IDF_TARGET_ESP32H4
+        default 9
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_0.
+
+    config GPIO_INPUT_1
+        int "GPIO input pin 1"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 3 if IDF_TARGET_ESP32H4
+        default 7
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_1.
+
+    config GPIO_INPUT_2
+        int "GPIO input pin 2"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 3 if IDF_TARGET_ESP32H4
+        default 5
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_2.
+
+    config GPIO_INPUT_3
+        int "GPIO input pin 3"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 3 if IDF_TARGET_ESP32H4
+        default 3
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_3.
+
+     config GPIO_INPUT_4
+        int "GPIO input pin 4"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 2 if IDF_TARGET_ESP32H4
+        default 37
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_4.
+
+    config GPIO_INPUT_5
+        int "GPIO input pin 5"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 3 if IDF_TARGET_ESP32H4
+        default 35
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_5.
+
+    config GPIO_INPUT_6
+        int "GPIO input pin 6"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 3 if IDF_TARGET_ESP32H4
+        default 33
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_6.
+
+    config GPIO_INPUT_7
+        int "GPIO input pin 7"
+        range ENV_GPIO_RANGE_MIN ENV_GPIO_IN_RANGE_MAX
+        default 3 if IDF_TARGET_ESP32H4
+        default 18
+        help
+            GPIO pin number to be used as GPIO_INPUT_IO_7.
+
+endmenu

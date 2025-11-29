@@ -1,0 +1,11 @@
+.DS_Store
+.idea
+*.log
+tmp/
+.cache/
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
